@@ -33,10 +33,12 @@
 ## Input:
 
 ### Output:
+<img width="1102" height="726" alt="2" src="https://github.com/user-attachments/assets/72ad780f-2021-45a1-8917-3601ba460ab0" />
+<img width="1068" height="645" alt="1" src="https://github.com/user-attachments/assets/2b156bb3-6701-4ebc-98c2-2533a0fd1e62" />
 
 
-### Name:
-### Register Number:
+### Name:Harikaran S
+### Register Number:26019036
 
 ## RESULT:
 ###   Thus the given product is reverse engineered and prototyped using 3D Printer.
